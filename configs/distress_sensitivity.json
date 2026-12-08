@@ -1,0 +1,66 @@
+{
+  "quantiles": [
+    5,
+    8,
+    10,
+    12,
+    15
+  ],
+  "positive_counts": {
+    "Q05": {
+      "Test": 47,
+      "Train": 161,
+      "Valid": 44
+    },
+    "Q08": {
+      "Test": 63,
+      "Train": 210,
+      "Valid": 55
+    },
+    "Q10": {
+      "Test": 69,
+      "Train": 236,
+      "Valid": 64
+    },
+    "Q12": {
+      "Test": 76,
+      "Train": 255,
+      "Valid": 70
+    },
+    "Q15": {
+      "Test": 86,
+      "Train": 282,
+      "Valid": 76
+    }
+  },
+  "batch_hashes": {
+    "M0": {
+      "Train": "1afaf968f95ae1c59d72d3c74109019d06534051ef6f301b4d4f039ce8f303f8",
+      "Valid": "e85468f920809f2b090384abbf9d7b99421b8297de1a93e4cee4d11257f9681b",
+      "Test": "8e1ee37cb2c31a5c9ab4f8b7338f9ad349a708a69bd03ab3a2c7dcafd8d96e4d"
+    },
+    "M1": {
+      "Train": "b88ce5b2a04b705043c1ca86236007f2617725aef0e106a21983eb96c7cee6db",
+      "Valid": "a3db54b28def576416061d5550be640c141a980669dec40a06eff6187b815cd2",
+      "Test": "05dc23ef78187d931de53bc7dc13688364b5a6ab4e19aa21a6260d16aa525bec"
+    },
+    "M2": {
+      "Train": "0adb86089570a4c7498e4e947c3407843b405203714705a598f05dd2a52ee012",
+      "Valid": "d9b62650b60f5dc0d3a37ee9536883d865db15b5a864225c475097ff4198d6a5",
+      "Test": "eca645b0a3528adf48da15b68916a28f1b57447ac678be7c17eb1dfd8f938465"
+    },
+    "M3": {
+      "Train": "b8ac3e7604e18cf9d497fe1e8739667981adc47158236f13f22bbea0595b0229",
+      "Valid": "a1c142077f9d64adf55d237cea4c26607c37c0c8184e65f8368c8048f9409858",
+      "Test": "96d0a1f4bc2c06fd1254721aa13950296a139a377ca9407bc4b5cc297f20eef1"
+    }
+  },
+  "selection_split": "Valid",
+  "configurations": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "archived_seed_records": 200
+}
